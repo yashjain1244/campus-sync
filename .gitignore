@@ -1,0 +1,15 @@
+# Backend
+backend/venv/
+backend/__pycache__/
+backend/env/
+backend/.env
+backend/.pyc
+bacnkend/.pyo
+backend/.vscode/
+backend/.idea/
+
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+.env
